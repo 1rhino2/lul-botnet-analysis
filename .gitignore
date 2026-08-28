@@ -1,0 +1,11 @@
+# Keep captured malware and raw honeypot data out of the public repo.
+samples/
+raw/
+*.elf
+*.bin
+*.zip
+*.7z
+*.rar
+*.pcap
+*.pcapng
+.DS_Store
