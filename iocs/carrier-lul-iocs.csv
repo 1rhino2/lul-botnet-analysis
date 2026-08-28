@@ -1,0 +1,18 @@
+type,value,notes
+sha256,c681b78a2922dae0d3c49919b80d23b34343ba9463303d5f53ec16ec4e2cf24f,ARM build lul.arm
+sha256,9bb9171ef0c05583e8c432e46a217912722abf8e344913f25bc36bb9a4a94802,ARMv5 build lul.arm5
+sha256,53ad3b3ba81cfb1b96d8c1e2c92fb3ee7fb693d92144c786ad29df41e8298a88,ARMv6 build lul.arm6
+sha256,56c2e73c1f6e68d3ab347f46c9db1ebf948bd0891cf3fd28ebf04479cec0796c,ARMv7 build lul.arm7
+sha256,3c877d369e9c087edcc49a932daa12bc0c72a4ccda9395d74cd2d51402146d50,MIPS big-endian build lul.mips
+sha256,339285484b60a51ae06e6e8d59cf177d5fda512f49eb38aaf8ef9b10e3b55703,MIPS little-endian build lul.mpsl
+domain,con.indianboatparty.st,Decoded controller hostname; no A or AAAA answer during triage
+domain,indianboatparty.st,Created 2026-08-10; Cloudflare authoritative DNS
+ipv4,2.26.136.128,Decoded fallback controller and active payload host
+url,http://2.26.136.128/lul.arm,Active ARM payload URL during collection
+url,http://2.26.136.128/lul.arm5,Active ARMv5 payload URL during collection
+url,http://2.26.136.128/lul.arm6,Active ARMv6 payload URL during collection
+url,http://2.26.136.128/lul.arm7,Active ARMv7 payload URL during collection
+url,http://2.26.136.128/lul.mips,Active MIPS big-endian payload URL during collection
+url,http://2.26.136.128/lul.mpsl,Active MIPS little-endian payload URL during collection
+artifact,/carrier,Decoded marker string
+artifact,telnet.wget,Argument supplied by the infection script
